@@ -1,0 +1,6 @@
+/* Login / registration / profile forms: white/neutral actions, public welcome is unchanged. */
+body.auth-page:not(.landing) .nav-signup,
+body.auth-page:not(.landing) .button:not(.button-outline),
+body.auth-page:not(.landing) .auth-submit,
+body.auth-page:not(.landing) button[type=submit]{background:linear-gradient(135deg,#fff,#e9e9e8)!important;color:#162634!important;border-color:rgba(255,255,255,.4)!important;box-shadow:0 7px 24px rgba(0,0,0,.12)!important}
+body.auth-page:not(.landing) .avatar-option.selected,body.auth-page:not(.landing) .choice.active{outline-color:#728b88!important}

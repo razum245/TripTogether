@@ -1,0 +1,111 @@
+/* Welcome page only. The authentication and application screens retain their styles. */
+body.landing{--welcome-red:#bc1019;--welcome-bright:#ef272e;--welcome-paper:#f8f2e9;--welcome-ink:#1d2525;background:var(--welcome-paper);color:var(--welcome-ink)}
+body.landing .public-nav{height:clamp(62px,5.4vw,82px);background:#faf5ee;border:0;padding:0 clamp(20px,4.6vw,76px)}
+body.landing .public-nav .public-brand{width:auto;min-width:0}
+body.landing .public-nav .brand-name{font-size:clamp(13px,1.35vw,20px);letter-spacing:.045em;font-weight:780}
+body.landing .public-nav .mountain-logo{width:82px;height:28px}
+body.landing .public-nav .public-links{font-size:clamp(13px,1.15vw,17px);font-weight:680;gap:clamp(20px,3.4vw,52px)}
+body.landing .public-links a:hover,body.landing .welcome-footer-nav nav a:hover{color:var(--welcome-bright)}
+body.landing a:focus-visible{outline:2px solid #ee383d;outline-offset:5px;border-radius:4px}
+body.landing .welcome-inner{width:min(1440px,91%);margin-inline:auto}
+body.landing .welcome-overline{text-transform:uppercase;letter-spacing:.24em;font-size:clamp(11px,1.05vw,15px);font-weight:800;line-height:1.55;margin:0}
+body.landing .welcome-hero{position:relative;min-height:clamp(460px,41.5vw,720px);display:grid;place-items:center;padding:clamp(36px,3.3vw,60px) 5%;text-align:center;color:#fff;background:linear-gradient(90deg,rgba(10,21,26,.17),rgba(8,19,24,.57) 33%,rgba(8,19,24,.63) 65%,rgba(8,19,24,.23)),linear-gradient(0deg,#07151c35,transparent 55%,#07151c32),url('assets/hero.webp') center 53%/cover no-repeat}
+body.landing .welcome-hero-content{width:min(100%,1080px);margin:auto}
+body.landing .welcome-rule{width:min(225px,50%);height:1px;background:#ffffff65;margin:clamp(15px,1.6vw,25px) auto}
+body.landing .welcome-hero h1{font-size:clamp(52px,6.1vw,98px);font-weight:850;line-height:.99;letter-spacing:-.043em;margin:0 auto 22px;text-shadow:0 3px 22px #0002}
+body.landing em{font-style:normal;color:var(--welcome-bright)}
+body.landing .welcome-lead{font-size:clamp(15px,1.46vw,22px);max-width:780px;line-height:1.5;margin:0 auto 26px;color:#fff}
+body.landing .welcome-cta{display:flex;justify-content:center;align-items:center;gap:clamp(12px,2vw,28px);flex-wrap:wrap}
+body.landing .welcome-button{display:inline-flex;align-items:center;justify-content:center;gap:15px;min-height:clamp(48px,4.8vw,68px);padding:12px clamp(20px,2.4vw,36px);border-radius:clamp(12px,1.35vw,20px);font-size:clamp(14px,1.3vw,19px);font-weight:750;line-height:1.3;text-align:center;transition:background .18s,transform .18s}
+body.landing .welcome-button:hover{transform:translateY(-2px)}
+body.landing .welcome-button span{font-size:1.2em;line-height:1}
+body.landing .welcome-button-cream{background:#f7eee1;color:#171c1b}body.landing .welcome-button-cream:hover{background:#fff}
+body.landing .welcome-button-red{background:var(--welcome-red);color:white}body.landing .welcome-button-red:hover{background:#9e0a12}
+body.landing .welcome-features{padding-block:clamp(30px,3vw,48px) clamp(36px,4.8vw,72px);scroll-margin-top:18px}
+body.landing .welcome-features>h2{text-align:center;margin:0 0 24px}
+body.landing .welcome-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,26px)}
+body.landing .welcome-feature{background:linear-gradient(135deg,#fcf8f2,#f8f3ec);border:1px solid #e8dfd3;border-radius:clamp(17px,1.8vw,26px);padding:clamp(22px,2.3vw,35px);box-shadow:0 10px 24px #4f392e06}
+body.landing .welcome-feature-top{display:flex;align-items:center;gap:clamp(22px,2.6vw,38px);margin-bottom:13px;color:var(--welcome-red);font-size:clamp(15px,1.5vw,21px);font-weight:800}
+body.landing .welcome-feature-icon{display:grid;place-items:center;width:clamp(48px,5.1vw,75px);aspect-ratio:1;border:1px solid #eee3d7;border-radius:13px;background:#f1e9de;color:var(--welcome-red)}
+body.landing .welcome-feature-icon svg{width:58%;height:58%;fill:none;stroke:currentColor;stroke-width:1.45;stroke-linecap:round;stroke-linejoin:round}
+body.landing .welcome-feature h3{font-size:clamp(19px,2vw,29px);font-weight:790;letter-spacing:-.035em;line-height:1.2;margin:0 0 12px}
+body.landing .welcome-feature p{font-size:clamp(14px,1.36vw,19px);line-height:1.55;color:#454745;margin:0}
+body.landing .welcome-stories{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:clamp(28px,4vw,64px);padding-block:clamp(12px,1.4vw,24px) clamp(42px,4vw,68px);scroll-margin-top:18px}
+body.landing .welcome-story-copy h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(31px,3.5vw,55px);font-weight:550;letter-spacing:-.035em;line-height:1.08;margin:17px 0 18px}
+body.landing .welcome-story-copy h2 em{font-family:Inter,Manrope,system-ui,sans-serif;font-weight:850;color:var(--welcome-red);font-size:1.12em}
+body.landing .welcome-story-copy>p:not(.welcome-overline){font-size:clamp(15px,1.4vw,20px);max-width:530px;line-height:1.5;color:#454745;margin:0 0 22px}
+body.landing .welcome-story-photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+body.landing .welcome-story-photos img{width:100%;height:auto;aspect-ratio:.86;object-fit:cover;border-radius:clamp(14px,1.6vw,24px)}
+body.landing .welcome-story-photos img:first-child{object-position:48% center}body.landing .welcome-story-photos img:last-child{object-position:55% center}
+body.landing .welcome-footer{color:#fff;background:linear-gradient(0deg,#101617f5 0%,#101617bd 30%,#10161784 67%,#10161730 100%),linear-gradient(90deg,#0c161b55,transparent),url('assets/himalaya-footer-photo.webp') center 18%/cover no-repeat;min-height:clamp(430px,41vw,700px);padding:clamp(75px,8vw,140px) 0 24px;display:flex;align-items:stretch}
+body.landing .welcome-footer-inner{display:flex;flex-direction:column;justify-content:space-between;gap:clamp(38px,7vw,100px)}
+body.landing .welcome-footer-callout{display:grid;grid-template-columns:1.55fr 1fr;align-items:end;gap:clamp(24px,4vw,62px)}
+body.landing .welcome-footer-callout h2{font-size:clamp(38px,5.2vw,80px);font-weight:850;letter-spacing:-.045em;line-height:1.02;margin:17px 0 0}
+body.landing .welcome-footer-copy{border-left:1px solid #ffffff50;padding:0 0 5px clamp(20px,3vw,44px);font-size:clamp(15px,1.4vw,20px);line-height:1.55}
+body.landing .welcome-footer-copy p{margin:0 0 20px;max-width:430px}
+body.landing .welcome-footer-copy a{display:inline-flex;align-items:center;gap:10px;font-size:clamp(13px,1.1vw,17px);font-weight:750;border-bottom:1px solid #fff9;padding-bottom:7px}
+body.landing .welcome-footer-copy a:hover{color:#f4cfc5}
+body.landing .welcome-footer-nav{display:flex;align-items:center;gap:clamp(24px,4vw,65px);padding-bottom:22px;border-bottom:1px solid #fff6}
+body.landing .welcome-footer-nav .public-brand{color:white;width:auto;align-items:center;flex-shrink:0}
+body.landing .welcome-footer-nav .brand-name{font-size:clamp(13px,1.35vw,19px);letter-spacing:.04em;font-weight:750}
+body.landing .welcome-footer-nav .brand-symbol{margin:0}
+body.landing .welcome-footer-nav nav{display:flex;gap:clamp(16px,2.7vw,42px);flex-wrap:wrap;font-size:clamp(12px,1.1vw,16px);font-weight:650}
+body.landing .welcome-back-top{margin-left:auto;border:1px solid #fff8;border-radius:9px;display:grid;place-items:center;width:38px;height:38px;font-size:20px;flex-shrink:0}
+body.landing .welcome-footer-bottom{display:flex;justify-content:space-between;gap:16px;font-size:clamp(11px,1.05vw,15px);margin-top:calc(-1 * clamp(24px,5.4vw,78px))}
+@media(max-width:760px){
+ body.landing .public-nav{height:auto;min-height:78px;padding:12px 12px;gap:10px}
+ body.landing .public-nav .public-links{gap:clamp(13px,5vw,34px);font-size:13px}
+ body.landing .welcome-hero{min-height:510px;padding:46px 5%;background-position:45% center}
+ body.landing .welcome-hero h1{font-size:clamp(40px,7.8vw,63px)}
+ body.landing .welcome-lead{max-width:560px}
+ body.landing .welcome-feature-grid{grid-template-columns:1fr}
+ body.landing .welcome-feature{padding:21px}
+ body.landing .welcome-features>h2{margin-bottom:18px}
+ body.landing .welcome-stories{grid-template-columns:1fr;gap:24px}
+ body.landing .welcome-story-copy h2 br{display:none}
+ body.landing .welcome-story-copy h2 em{display:block}
+ body.landing .welcome-story-photos img{aspect-ratio:.9}
+ body.landing .welcome-footer{min-height:520px;padding-top:68px;background-position:55% center}
+ body.landing .welcome-footer-inner{gap:34px}
+ body.landing .welcome-footer-callout{grid-template-columns:1fr;gap:24px}
+ body.landing .welcome-footer-copy{padding-left:0;border-left:0}
+ body.landing .welcome-footer-nav{flex-wrap:wrap;gap:15px}
+ body.landing .welcome-footer-nav nav{order:3;flex-basis:100%}
+ body.landing .welcome-footer-bottom{flex-direction:column;gap:5px;margin-top:-17px}
+}
+@media(max-width:480px){body.landing .welcome-cta{flex-direction:column;gap:10px}body.landing .welcome-cta .welcome-button{width:min(100%,325px)}body.landing .welcome-hero h1{font-size:clamp(37px,9vw,48px)}body.landing .welcome-hero{min-height:520px}body.landing .welcome-footer-callout h2{font-size:clamp(34px,8vw,43px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}body.landing .welcome-button{transition:none}}
+
+/* Keep anchored sections fully visible below the sticky welcome header. */
+body.landing :is(#features,#stories,#about) { scroll-margin-top: 96px; }
+@media (max-width: 760px) {
+  body.landing :is(#features,#stories,#about) { scroll-margin-top: 120px; }
+}
+
+/* v11: Restore the original three-photo welcome hero. Only the title changes. */
+body.landing .welcome-main > .splash-collage {
+  margin:12px 12px 0;
+}
+body.landing .splash-collage .splash-content {
+  width:min(1250px,90%);
+}
+body.landing .splash-collage .splash-content h1 {
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:clamp(42px,5.25vw,84px);
+  font-weight:500;
+  line-height:1.04;
+  letter-spacing:-.045em;
+  color:#fff;
+}
+@media(max-width:1000px){
+  body.landing .splash-collage .splash-content h1 {font-size:clamp(42px,5.9vw,67px)}
+}
+@media(max-width:690px){
+  body.landing .welcome-main > .splash-collage {margin:7px 7px 0;height:auto;min-height:max(610px,calc(100svh - 105px));}
+  body.landing .splash-collage .splash-content {position:relative;grid-column:1/-1;grid-row:1;align-self:center;justify-self:center;top:auto;left:auto;transform:none;padding:44px 0;width:90%;}
+  body.landing .splash-collage .splash-col {grid-row:1;}
+  body.landing .splash-collage .spl-left {grid-column:1;}
+  body.landing .splash-collage .spl-center {grid-column:2;}
+  body.landing .splash-collage .spl-right {grid-column:3;}
+  body.landing .splash-collage .splash-content h1 {font-size:clamp(35px,8.5vw,52px);}
+}

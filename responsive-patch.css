@@ -1,0 +1,195 @@
+/* TripTogether responsive refinement patch
+   Adds extra phone + tablet polish without changing the approved desktop composition. */
+html,body{overflow-x:clip}
+img,svg,video,canvas,iframe{max-width:100%}
+button,input,select,textarea{font:inherit}
+
+@media (max-width:1180px){
+  .wrap,.page-content,.home-container,.featured-container,.ed-inner{width:calc(100% - 40px)!important}
+  .quick.fields{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .quick.fields>.btn{grid-column:1/-1;width:100%}
+  .trip-top .row.between{gap:16px}
+  .trip-top .meta-line{row-gap:8px}
+  .story-actions{flex-wrap:wrap}
+  .featured-columns{grid-template-columns:1fr!important}
+  .featured-import{grid-template-columns:1fr!important;gap:16px}
+  .community-toolbar{gap:12px}
+}
+
+@media (max-width:1024px){
+  .topbar>.wrap{width:calc(100% - 32px)!important}
+  .trip-top .row.between,
+  body:is(.page-route,.page-map,.page-voting,.page-organization,.page-budget,.page-notes) .trip-top .row.between{flex-direction:column;align-items:flex-start!important}
+  .trip-top .row.between>div:last-child{width:100%}
+  .hero-actions,.small-actions,.story-actions,.featured-actions,.ed-hero-actions{gap:10px}
+  .ed-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .community-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+  .story-content,.home-about-grid,.home-help-grid{gap:24px}
+  .invite-toolbar{gap:10px}
+  body.register-view .register-card{width:min(760px,88vw)!important}
+  body.profile-view .profile-card{width:min(940px,90vw)!important}
+}
+
+@media (max-width:900px){
+  .page-content,.wrap,.home-container,.featured-container,.ed-inner{width:calc(100% - 30px)!important}
+  .hero-actions,.story-actions,.trips-hero-actions,.my-trip-actions,.featured-actions,.ed-hero-actions{display:flex;flex-direction:column;align-items:stretch}
+  .hero-actions .btn,.story-actions .btn,.trips-hero-actions .btn,.my-trip-actions .btn,.featured-actions .btn,.ed-hero-actions .btn{width:100%;justify-content:center}
+  .community-toolbar{flex-direction:column;align-items:stretch}
+  .community-search{width:100%}
+  .community-switch{justify-content:space-between}
+  .page-my-trips .trips-list-grid,.community-grid,.grid-3,.grid-4{grid-template-columns:1fr!important}
+  .home-events-grid{grid-template-columns:1fr 1fr!important}
+  .trips-section-actions{flex-wrap:wrap}
+  .tt-section-bottom{padding:58px 24px!important;min-height:210px!important}
+  body.profile-view .profile-grid{grid-template-columns:1fr!important}
+  body.profile-view .profile-avatar{border-right:0!important;border-bottom:1px solid rgba(227,216,208,.65)!important}
+}
+
+@media (max-width:680px){
+  .page-content,.wrap,.home-container,.featured-container,.ed-inner{width:calc(100% - 22px)!important}
+  .topbar>.wrap{width:calc(100% - 22px)!important}
+  .topbar{height:68px}
+  .trip-top,.pane,.pane-large,.glass{border-radius:20px}
+  .trip-top h1,.page-title{font-size:clamp(28px,8.8vw,36px)!important}
+  .trip-top .meta-line{gap:10px 14px;font-size:12px}
+  .subnav{margin:14px 0 18px}
+  .subnav a{padding:10px 13px;font-size:12px}
+  .map-frame,.map-shell,.map-placeholder,
+  .page-map .map-placeholder,.page-map .map-shell,.page-map .map-frame{height:340px!important;min-height:340px!important}
+  .home-copy h1,.featured-cover h1,.ed-trip-hero h1,.tt-section-cover h2{line-height:.95}
+  .home-events-grid{grid-template-columns:1fr!important}
+  .home-event-card:last-child{grid-column:auto!important}
+  .trips-section-top,.trips-section-actions{flex-direction:column;align-items:stretch!important}
+  .featured-cover-inner{padding:36px 0!important}
+  .featured-meta{flex-wrap:wrap;gap:10px}
+  .featured-gallery button:first-child{min-height:220px}
+  .featured-gallery button{height:140px}
+  .ed-shortcuts{grid-template-columns:1fr}
+  .tt-section-bottom{padding:52px 18px!important;min-height:180px!important}
+  body.register-view .auth-scene,body.profile-view .auth-scene{padding:16px 10px 30px!important}
+  body.register-view .register-card,body.profile-view .profile-card{width:min(100%,calc(100vw - 20px))!important;padding:24px 16px 20px!important;border-radius:20px!important}
+  body.register-view .register-intro h1,body.profile-view .profile-heading h1{font-size:clamp(32px,10vw,43px)!important}
+  body.register-view .register-intro p,body.profile-view .profile-heading p{font-size:14px!important}
+  body.register-view .avatar-picker{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+}
+
+@media (max-width:480px){
+  .topbar>.wrap{gap:6px!important}
+  .brand{font-size:17px!important;gap:6px!important}
+  .brand .mark{width:34px!important}
+  .top-right{gap:5px!important}
+  .topbar .round,.mobile-menu{width:38px;height:38px}
+  .trip-top{padding:18px!important}
+  .trip-top .btn,.hero-actions .btn,.story-actions .btn,.featured-actions .btn,.ed-hero-actions .btn,.trips-hero-cta,.trips-hero-outline{min-height:52px}
+  .home-copy h1{font-size:clamp(38px,11vw,52px)!important}
+  .tt-section-cover{padding:24px 18px!important}
+  .tt-section-cover h2{font-size:clamp(34px,11vw,48px)!important}
+  .tt-section-cover p{font-size:13px!important}
+  .community-card-body,.featured-cost,.featured-review,.dialog{padding:18px!important}
+  .dialog{width:min(94vw,560px)!important}
+  .toast-root{right:12px;left:12px;max-width:none}
+  .footnote{font-size:10px;margin-top:20px}
+  .home-ending-inner{padding-top:72px!important}
+  .trips-bottom-strip{padding:220px 18px 54px!important}
+  .tt-section-bottom b{font-size:20px!important}
+}
+
+/* v8: Keep every page header in view without removing it from document flow.
+   overflow:clip above avoids creating a separate scroll container on the body. */
+body > .public-nav, #siteRoot > .topbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 200 !important;
+}
+/* Dialogs and notifications must remain above the pinned navigation. */
+#siteRoot > .modal-backdrop { z-index: 300; }
+#siteRoot > .toast-root { z-index: 310; }
+body.page-dashboard :is(#events,#help,#about) { scroll-margin-top: 88px !important; }
+@media (max-width: 1020px) {
+  #siteRoot > .topbar .nav.show {
+    max-height: calc(100dvh - 85px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+}
+
+/* v14: readable account dropdown on every authenticated page. */
+.topbar .top-right > .dropdown:has(> #userPopover),
+.profile-nav .profile-nav-right > .profile-dropdown:has(> #profileUserMenu) {
+  position: relative;
+  z-index: 230;
+}
+#userPopover, #profileUserMenu {
+  position: absolute !important;
+  top: calc(100% + 10px) !important;
+  right: 0 !important;
+  left: auto !important;
+  width: 210px !important;
+  min-width: 0 !important;
+  max-width: calc(100vw - 24px) !important;
+  margin: 0 !important;
+  padding: 8px !important;
+  box-sizing: border-box;
+  background: #fffaf5 !important;
+  color: #241b17 !important;
+  border: 1px solid #e5d6cd !important;
+  border-radius: 16px !important;
+  box-shadow: 0 12px 30px rgba(25, 16, 12, .23) !important;
+  z-index: 240;
+  color-scheme: light;
+}
+#userPopover[hidden], #profileUserMenu[hidden] { display: none !important; }
+#userPopover:not([hidden]), #profileUserMenu:not([hidden]) { display: grid !important; gap: 3px; }
+#userPopover :is(a, button), #profileUserMenu :is(a, button) {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 42px;
+  padding: 10px 12px !important;
+  border: 0;
+  border-radius: 10px;
+  background: transparent !important;
+  color: #241b17 !important;
+  font-size: 14px;
+  font-weight: 650;
+  text-align: left;
+  opacity: 1;
+}
+#userPopover svg, #profileUserMenu svg { color: inherit !important; }
+#userPopover :is(a, button):is(:hover, :focus-visible),
+#profileUserMenu :is(a, button):is(:hover, :focus-visible) {
+  background: #f5e8df !important;
+  color: #8e1019 !important;
+  outline-color: #8e1019;
+}
+
+/* v15: keep all travel-menu labels legible, including repeated openings. */
+#tripsPopover, #profileTrips {
+  background: #fffaf5 !important;
+  color: #241b17 !important;
+  border: 1px solid #e5d6cd !important;
+  border-radius: 16px !important;
+  box-shadow: 0 12px 30px rgba(25,16,12,.23) !important;
+  color-scheme: light;
+}
+#tripsPopover[hidden], #profileTrips[hidden] { display: none !important; }
+#tripsPopover:not([hidden]), #profileTrips:not([hidden]) { display: grid !important; gap: 3px; }
+#tripsPopover :is(a,button), #profileTrips :is(a,button) {
+  background: transparent !important;
+  color: #241b17 !important;
+  opacity: 1 !important;
+  border-radius: 10px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+#tripsPopover small, #profileTrips small { color: #72564b !important; }
+#tripsPopover .divide { background: #e5d6cd !important; }
+#tripsPopover svg, #profileTrips svg { color: inherit !important; }
+#tripsPopover :is(a,button):is(:hover,:focus-visible),
+#profileTrips :is(a,button):is(:hover,:focus-visible) {
+  background: #f5e8df !important;
+  color: #8e1019 !important;
+  outline-color: #8e1019 !important;
+}
